@@ -1,0 +1,215 @@
+ .full-width-container {
+            width: 93%;
+            max-width: none;
+            margin: 20px auto;
+            padding: 0 1%;
+        }
+
+        .full-width-card {
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+            margin-bottom: 25px;
+            border: none;
+            width: 100%;
+        }
+
+        .card-header {
+            /* background-color: #898d90; */
+            color: #000000;
+            border-radius: 8px 8px 0 0 !important;
+            padding: 12px 20px;
+            font-weight: 600;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 0;
+        }
+
+        .form-group label {
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+            color: #5a5c69;
+            display: block;
+        }
+
+        .form-control {
+            border-radius: 5px;
+            padding: 10px 15px;
+            border: 1px solid #d1d3e2;
+            width: 100%;
+            transition: all 0.2s;
+            font-size:0.9rem;
+        }
+
+        .form-control:focus {
+            border-color: #bac8f3;
+            box-shadow: 0 0 0 0.2rem rgba(78, 115, 223, 0.25);
+        }
+
+        #pass-toggle-btn {
+            position: absolute;
+            right: 15px;
+            top: 38px;
+            cursor: pointer;
+            color: #6e707e;
+        }
+
+        .submit-area {
+            grid-column: 1 / -1;
+            text-align: right;
+            padding: 0 20px 20px;
+        }
+
+        .btn-submit {
+            background-color: #2596be;
+            border-color: #2596be;
+            padding: 10px 25px;
+            font-weight: 500;
+            border-radius: 5px;
+            transition: all 0.3s;
+            color: white;
+        }
+
+        .btn-submit:hover {
+            background-color: #898d90;
+            border-color: #898d90;
+            color: white;
+        }
+
+        .table-container {
+            padding: 0 20px 20px;
+        }
+
+        .table-responsive {
+            border-radius: 8px;
+
+            -webkit-overflow-scrolling: touch;
+        }
+
+
+        .table thead th {
+            background-color: #2596be;
+            color: white;
+            border-bottom: none;
+            padding: 12px 15px;
+        }
+
+        .table-striped tbody tr:nth-of-type(odd) {
+            background-color: rgba(78, 115, 223, 0.05);
+        }
+
+        .error-text {
+            color: #e74a3b !important;
+            font-size: 0.875rem;
+            margin-top: 0.25rem;
+            display: block;
+        }
+
+        .table-responsive {
+            overflow-x: unset;
+        }
+
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .full-width-container {
+                width: 96%;
+                margin: 15px auto;
+            }
+
+            .form-grid {
+                grid-template-columns: 1fr;
+                gap: 15px;
+                padding: 15px;
+            }
+
+            .card-header {
+                padding: 10px 15px;
+                font-size: 1.1rem;
+            }
+
+            .table-responsive {
+                overflow-x: auto;
+                -webkit-overflow-scrolling: touch;
+            }
+
+            .table-responsive table {
+                min-width: 600px;
+                /* Adjust based on your column count */
+            }
+
+        }
+
+        @media (max-width: 576px) {
+            .full-width-container {
+                width: 94%;
+                margin: 10px auto;
+            }
+
+            .form-grid {
+                padding: 10px;
+            }
+
+            .submit-area {
+                padding: 0 10px 15px;
+            }
+
+            .btn-submit {
+                width: 100%;
+                padding: 12px;
+            }
+        }
+
+        body,
+        .navbar,
+        .btn-register {
+            font-family: 'Poppins', sans-serif;
+        }
+
+      
+        table,
+        th,
+        td,
+        h3 {
+            font-family: 'Poppins', sans-serif !important;
+        }
+
+        .pagination .page-link {
+            color: #2596be;
+          
+        }
+
+      
+        .pagination .page-link:hover {
+            color: #14A085;
+            background-color: #e6f7f5;
+        }
+
+      
+        .pagination .page-item.active .page-link {
+            background-color: #2596be;
+            border-color: #2596be;
+            color: white;
+        }
+
+        .btn {
+            padding: 0.45rem 1.5rem 0.35rem;
+        }
+
+       
+        .gradient-custom {
+            background: #2596be;
+            background: linear-gradient(90deg, #2596be 0%, #6bb1e1 100%);
+        }
+
+       
+        .navbar-brand i {
+            color: #0e7863;
+        }
